@@ -1,0 +1,8 @@
+node_modules
+.git
+.gitignore
+Dockerfile
+Containerfile
+npm-debug.log
+coverage
+dist
